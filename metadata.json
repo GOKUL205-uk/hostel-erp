@@ -1,0 +1,6 @@
+{
+  "name": "Hostel ERP",
+  "description": "A multi-tenant Hostel ERP featuring tenant isolation, role-based dashboards (Super Admin, Admin, Warden, Student), room capacity validation, leave approval workflows, complaint tracking, daily attendance logging, and automated fee receipt generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
